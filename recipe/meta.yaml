@@ -3,7 +3,7 @@
 
 package:
   name: r-maditr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 77b0b5f2e4e686d84925098673eaa61ecdc0815d21489595bd53697edfa48272
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
